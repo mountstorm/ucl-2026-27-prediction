@@ -5,22 +5,22 @@
 A Monte Carlo model of the 2026-27 Champions League. It locks in every real result so far, then plays out the rest of the season 50,000 times: the league phase, the play-offs, the bracket, and the final in Madrid on 5 June 2027. Plain Python 3.9+, no dependencies.
 
 <!-- prediction:start -->
-## Current prediction (after matchday 5, 90 of 144 league games played)
+## Current prediction (after matchday 6, 99 of 144 league games played)
 
 | # | Club | Pts | Rating (pre → now) | Top 8 | Last 16 | QF | SF | Final | **Win** |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | **Paris Saint-Germain** | 13 | 2005 → 2040 | 96.4% | 99.4% | 80.3% | 56.6% | 36.3% | **21.5%** |
-| 2 | Arsenal | 11 | 1990 → 2004 | 81.6% | 96.5% | 71.8% | 44.5% | 25.9% | **14.2%** |
-| 3 | Real Madrid | 15 | 1950 → 1985 | 99.7% | 99.9% | 74.4% | 46.4% | 25.4% | **13.1%** |
-| 4 | Barcelona | 12 | 1960 → 1982 | 85.1% | 96.7% | 69.7% | 41.7% | 22.8% | **11.8%** |
-| 5 | Bayern Munich | 8 | 1975 → 1974 | 42.2% | 87.0% | 56.2% | 31.3% | 17.2% | **8.8%** |
-| 6 | Liverpool | 12 | 1935 → 1954 | 89.5% | 97.2% | 66.6% | 36.5% | 18.2% | **8.6%** |
-| 7 | Manchester City | 10 | 1945 → 1949 | 51.3% | 87.7% | 54.0% | 28.3% | 14.4% | **7.1%** |
-| 8 | Inter Milan | 9 | 1895 → 1901 | 33.1% | 78.0% | 39.7% | 18.0% | 7.8% | **3.3%** |
-| 9 | Atlético Madrid | 7 | 1880 → 1875 | 11.5% | 61.8% | 26.7% | 11.6% | 4.8% | **2.2%** |
-| 10 | Como | 12 | 1805 → 1849 | 51.1% | 80.0% | 37.2% | 13.7% | 4.8% | **1.8%** |
+| 1 | **Paris Saint-Germain** | 14 | 2005 → 2037 | 97.4% | 99.6% | 79.8% | 56.0% | 36.2% | **21.3%** |
+| 2 | Arsenal | 11 | 1990 → 2004 | 87.2% | 97.4% | 73.3% | 45.9% | 27.1% | **15.0%** |
+| 3 | Barcelona | 15 | 1960 → 1990 | 98.7% | 99.7% | 73.8% | 46.7% | 26.0% | **13.6%** |
+| 4 | Real Madrid | 15 | 1950 → 1985 | 99.9% | 100.0% | 73.6% | 47.0% | 26.0% | **13.4%** |
+| 5 | Liverpool | 12 | 1935 → 1954 | 92.5% | 98.1% | 67.2% | 37.2% | 18.5% | **8.7%** |
+| 6 | Manchester City | 10 | 1945 → 1941 | 39.1% | 84.4% | 50.6% | 25.6% | 13.0% | **6.3%** |
+| 7 | Bayern Munich | 8 | 1975 → 1948 | 5.6% | 69.5% | 36.6% | 20.3% | 10.7% | **5.4%** |
+| 8 | Inter Milan | 9 | 1895 → 1901 | 40.7% | 80.4% | 43.2% | 19.0% | 8.4% | **3.8%** |
+| 9 | Atlético Madrid | 7 | 1880 → 1875 | 13.6% | 62.1% | 27.8% | 12.0% | 5.0% | **2.4%** |
+| 10 | Como | 12 | 1805 → 1849 | 57.8% | 83.0% | 39.7% | 14.4% | 5.2% | **1.9%** |
 
-Favourite: **Paris Saint-Germain** (21.5%, 16.6% before matchday 1). Most likely final: Paris Saint-Germain v Real Madrid (6.8%). Results from ESPN, fetched 2026-11-26T04:13Z.
+Favourite: **Paris Saint-Germain** (21.3%, 16.6% before matchday 1). Most likely final: Arsenal v Paris Saint-Germain (6.5%). Results from ESPN, fetched 2026-12-09T06:52Z.
 <!-- prediction:end -->
 
 ## Run it
